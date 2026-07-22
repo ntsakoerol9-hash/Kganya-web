@@ -1,0 +1,4 @@
+SUPABASE_URL=your_project_url
+SUPABASE_ANON_KEY=your_publishable_key
+JWT_SECRET=your_secure_secret_here
+PORT=5000
